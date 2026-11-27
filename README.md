@@ -45,7 +45,7 @@ The dashboard was built using the following tools and techniques:
 
 ## 📁 Files in This Repository
 * `MS_Dashboard.pbix` – Full interactive Power BI Desktop report file.
-* `Screenshots/` – High-resolution previews of the **Dashboard**, **MTD Report**, and **Same Period Last Year** pages.
+* `Screenshots/` – https://github.com/yash-garasiya22/Mobile-Sales-Dashboard/blob/main/ScreenShort%20of%20mobile%20sales%20dashboard.png
 
 ---
 
