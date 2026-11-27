@@ -51,5 +51,7 @@ The dashboard was built using the following tools and techniques:
 
 ## 👤 Author
 **Yash Garasiya**  
-* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com)  
+* **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/
+yash-garasiya-9137b2400
+ 
 * **Email:** yashgarasiya2@gmail.com
